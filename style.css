@@ -1,0 +1,26 @@
+:root{--bg:#fafafa;--card:#fff;--primary:#0ea5e9;--muted:#64748b;--text:#0f172a}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.inner{max-width:1100px;margin:0 auto;padding:0 1rem}
+.site-header{background:#fff;border-bottom:1px solid #e6eef8}
+.site-header .inner{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+.brand{margin:0;font-size:1.1rem}
+.nav a{margin-left:1rem;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--primary)}
+.container{max-width:1100px;margin:1rem auto;padding:0 1rem;display:grid;grid-template-columns:1fr;gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 1px 3px rgba(2,6,23,.05)}
+.hero h2{margin-top:0}
+.btn{display:inline-block;padding:.5rem .8rem;background:var(--primary);color:#fff;border-radius:6px;text-decoration:none}
+.highlights ul{margin:0;padding-left:1.1rem}
+.grid{display:grid;grid-template-columns:1fr;gap:.8rem}
+.project{padding:.6rem;border:1px solid #eef2f7;border-radius:6px}
+.site-footer{padding:1rem;text-align:center;color:var(--muted);margin-top:1rem}
+
+/* To-do & products specific layout helpers */
+.controls{display:flex;gap:.5rem;align-items:center}
+
+/* Responsive */
+@media(min-width:700px){
+  .container{grid-template-columns:2fr 1fr}
+  .grid{grid-template-columns:1fr 1fr}
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="inner"><h1 class="brand">To-Do App</h1><nav class="nav"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="products.html">Products</a></nav></div></header>
+  <main class="container">
+    <section class="card">
+      <h2>My To-Do</h2>
+      <div class="controls">
+        <input id="newTask" placeholder="Add a task" style="flex:1;padding:.5rem;border:1px solid #e6eef8;border-radius:6px">
+        <button id="addBtn" class="btn">Add</button>
+      </div>
+      <ul id="list" style="margin-top:1rem;padding-left:0;list-style:none;display:grid;gap:.5rem"></ul>
+      <div style="margin-top:.8rem"><button id="clearBtn">Clear Completed</button></div>
+    </section>
+  </main>
+  <script src="todo.js"></script>
+</body>
+</html>

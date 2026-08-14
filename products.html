@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="inner"><h1 class="brand">Products</h1><nav class="nav"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="todo.html">To-Do</a></nav></div></header>
+  <main class="container">
+    <section class="card">
+      <h2>Products</h2>
+      <div class="controls">
+        <select id="category"><option value="all">All categories</option></select>
+        <select id="sort"><option value="default">Sort</option><option value="price-asc">Price ↑</option><option value="price-desc">Price ↓</option><option value="rating-desc">Rating</option></select>
+        <input id="search" placeholder="Search" style="flex:1;padding:.4rem;border:1px solid #e6eef8;border-radius:6px">
+      </div>
+      <div id="products" class="grid" style="margin-top:1rem"></div>
+    </section>
+  </main>
+  <script src="products.js"></script>
+</body>
+</html>
